@@ -1,0 +1,27 @@
+service:
+  name: "shrty"
+  domain: "example.com"
+  base_url: "https://example.com"
+
+database:
+  path: "/app/data/urls.db"
+
+auth:
+  api_keys:
+    - "sk-change-me-in-production"
+
+security:
+  rate_limit_per_min: 60
+  max_url_length: 2048
+  allowed_protocols:
+    - "http"
+    - "https"
+  reserved_paths:
+    - "up"
+    - "api"
+    - "health"
+    - "admin"
+    - "config"
+    - "static"
+    - "metrics"
+    - "favicon.ico"
